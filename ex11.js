@@ -1,0 +1,1 @@
+let cnt=0;for(let k=0;k<10;k++){let a=parseInt(prompt('Idade '+(k+1)));if(a>=18) cnt++;}console.log('Maiores de idade =',cnt);

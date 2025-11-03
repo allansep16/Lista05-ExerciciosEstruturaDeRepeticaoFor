@@ -1,0 +1,1 @@
+let nomes=[];for(let k=0;k<5;k++) nomes.push(prompt('Nome '+(k+1)));nomes.reverse();for(let n of nomes) console.log(n);

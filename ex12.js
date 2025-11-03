@@ -1,0 +1,1 @@
+let n=parseInt(prompt('Informe inteiro para fatorial:'));let f=1;for(let k=2;k<=n;k++) f*=k;console.log(`${n}! = ${f}`);

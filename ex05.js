@@ -1,0 +1,1 @@
+let s=0;for(let i=2;i<=200;i+=2) s+=i;console.log('Soma pares =',s);

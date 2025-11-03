@@ -1,0 +1,1 @@
+let N=parseInt(prompt('Informe N inteiro:'));for(let i=1;i<=N;i++) console.log(i);

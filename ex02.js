@@ -1,0 +1,1 @@
+let out='';for(let i=2;i<=50;i+=2) out+=i+'\n';console.log(out);

@@ -1,0 +1,1 @@
+let nums=[];for(let k=0;k<10;k++) nums.push(parseInt(prompt('Informe inteiro '+(k+1))));console.log('Maior =',Math.max(...nums),'Menor =',Math.min(...nums));

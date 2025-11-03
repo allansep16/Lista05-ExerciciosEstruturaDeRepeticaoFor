@@ -1,0 +1,1 @@
+let s=0;for(let k=0;k<5;k++) s+=parseFloat(prompt('Informe número '+(k+1)));console.log('Média =',s/5);

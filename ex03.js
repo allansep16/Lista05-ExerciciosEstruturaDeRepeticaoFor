@@ -1,0 +1,1 @@
+let n=parseInt(prompt('Número inteiro para tabuada:'));let out='';for(let i=1;i<=10;i++) out+=`${n} x ${i} = ${n*i}\n`;console.log(out);

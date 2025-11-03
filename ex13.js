@@ -1,0 +1,1 @@
+let N=parseInt(prompt('Número limite:'));let s=0;for(let k=3;k<=N;k+=3) s+=k;console.log('Soma múltiplos de 3 =',s);

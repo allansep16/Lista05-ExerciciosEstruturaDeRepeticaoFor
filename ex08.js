@@ -1,0 +1,1 @@
+let a=0,b=1;console.log(a);console.log(b);for(let k=3;k<=10;k++){let c=a+b;console.log(c);a=b;b=c}
